@@ -73,3 +73,14 @@ Die Startseite kommuniziert bewusst auf Deutsch:
 - kein Abonnement
 
 Preis-, Kauf- und Freemium-Details werden auf der öffentlichen Markenwebsite nicht beworben.
+
+
+## Markenabschnitt
+
+Die Startseite enthält einen Abschnitt „Wofür Aptario steht“ mit den Grundwerten:
+- Selbstbestimmung
+- Respekt
+- Integrität
+- Kontrolle
+
+Die frühere Zerlegung des Namens in einzelne Wortbestandteile wird bewusst nicht verwendet.
