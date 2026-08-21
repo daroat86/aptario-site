@@ -4,7 +4,7 @@ Statische Website für `aptario.de`.
 
 ## Dateien
 
-- `index.html` – Startseite mit App-Karten und APT + ARIO Markenidee
+- `index.html` – Startseite mit App-Karten und Aptario-Markenprinzipien
 - `styles.css` – gemeinsames Design
 - `impressum.html` – Impressum
 - `privacy/bewerbungstracker.html`
@@ -65,7 +65,7 @@ ergänzt werden.
 
 ## Öffentliche Markenprinzipien
 
-Die Startseite kommuniziert bewusst:
+Die Startseite kommuniziert bewusst auf Deutsch:
 - Datenschutz
 - Transparenz
 - Nutzerkontrolle
