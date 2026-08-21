@@ -1,32 +1,75 @@
-# Aptario Studio – statische Website
+# Aptario Studio Website v2
 
-Enthalten:
+Statische Website für `aptario.de`.
 
-- `/index.html`
-- `/styles.css`
-- `/privacy/bewerbungstracker.html`
-- `/privacy/mystuff.html`
+## Dateien
 
-## Vorgesehene URLs
+- `index.html` – Startseite mit App-Karten und APT + ARIO Markenidee
+- `styles.css` – gemeinsames Design
+- `impressum.html` – Impressum
+- `privacy/bewerbungstracker.html`
+- `privacy/mystuff.html`
 
-Nach Veröffentlichung unter aptario.de:
+## Neue Apps hinzufügen
 
-- https://aptario.de/
-- https://aptario.de/privacy/bewerbungstracker.html
-- https://aptario.de/privacy/mystuff.html
+Die Startseite ist absichtlich erweiterbar aufgebaut.
 
-Die Google-Play-Privacy-Policy-URL für Bewerbungstracker wäre dann:
+In `index.html` im Bereich:
 
-https://aptario.de/privacy/bewerbungstracker.html
+```html
+<div class="apps-grid">
+```
 
-## Wichtig vor Veröffentlichung
+einfach einen vorhandenen Block:
 
-Diese Dateien enthalten bewusst noch kein Impressum mit persönlichen Pflichtangaben.
-Bevor die Website dauerhaft als geschäftlicher Webauftritt genutzt wird, sollte ein
-korrektes Impressum ergänzt werden.
+```html
+<article class="app-card">
+...
+</article>
+```
 
-Die Datenschutztexte basieren auf dem aktuell beschriebenen App-Verhalten:
-lokale Speicherung, kein eigenes Aptario-Backend für Nutzerdaten, keine Werbung,
-kein eigenes Tracking/Analytics und Google Play Billing für den optionalen Einmalkauf.
-Wenn sich der Code ändert, müssen die Texte und die Angaben in Google Play Data Safety
-entsprechend aktualisiert werden.
+kopieren und App-Name, Kategorie, Beschreibung und Links anpassen.
+
+Für jede neue App sollte zusätzlich eine eigene Datenschutzseite unter `privacy/`
+angelegt werden, z. B.:
+
+`privacy/neue-app.html`
+
+## Upload zu GitHub
+
+Im Repository `daroat86/aptario-site` die vorhandenen Dateien durch diese Versionen
+ersetzen bzw. `impressum.html` neu hinzufügen.
+
+GitHub Pages bleibt weiterhin auf:
+
+- Branch: `main`
+- Folder: `/ (root)`
+- Custom domain: `aptario.de`
+- Enforce HTTPS: aktiviert
+
+## Hinweis Impressum
+
+Aktuell enthalten:
+
+David Ross  
+Aptario Studio  
+Lindenallee 4  
+45127 Essen  
+Deutschland  
+support@aptario.de
+
+Falls später eine Umsatzsteuer-ID, Handelsregistereintragung oder andere
+gesetzlich relevante Angabe hinzukommt, sollte das Impressum entsprechend
+ergänzt werden.
+
+
+## Öffentliche Markenprinzipien
+
+Die Startseite kommuniziert bewusst:
+- Datenschutz
+- Transparenz
+- Nutzerkontrolle
+- keine Werbung
+- kein Abonnement
+
+Preis-, Kauf- und Freemium-Details werden auf der öffentlichen Markenwebsite nicht beworben.
