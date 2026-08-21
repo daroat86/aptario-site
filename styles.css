@@ -222,3 +222,197 @@ code {
   .nav { align-items: flex-start; flex-direction: column; }
   main { padding-top: 36px; }
 }
+
+
+/* App-Karten: klar getrennte, erweiterbare Struktur */
+.apps-grid {
+  align-items: stretch;
+}
+
+.app-card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  min-height: 300px;
+  box-shadow: 0 8px 24px rgba(23, 32, 51, 0.045);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.app-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(23, 32, 51, 0.075);
+  border-color: #d6dce6;
+}
+
+.app-card-header {
+  padding: 22px 24px 18px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfe 100%);
+}
+
+.app-card-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 205px;
+}
+
+.app-card h3 {
+  font-size: 1.35rem;
+  margin: 2px 0 0;
+}
+
+.app-card .app-meta {
+  margin: 0 0 4px;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.app-card .app-links {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.app-card .app-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 7px 11px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.app-card .app-links a:hover {
+  background: var(--accent-soft);
+  border-color: #dbe5ff;
+}
+
+.apps-placeholder-note {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+
+/* Markenbedeutung Aptario */
+.brand-meaning {
+  margin-top: 48px;
+  padding: 34px;
+  background:
+    radial-gradient(circle at top right, rgba(36,87,214,.10), transparent 34%),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.brand-meaning-intro {
+  max-width: 760px;
+}
+
+.brand-origin {
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--accent-soft);
+  border: 1px solid #dbe5ff;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.brand-origin-mark {
+  width: 82px;
+  height: 82px;
+  border-radius: 18px;
+  background: var(--accent);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 1.45rem;
+  font-weight: 850;
+  letter-spacing: .04em;
+  box-shadow: 0 10px 26px rgba(36,87,214,.18);
+}
+
+.brand-origin h3 {
+  margin: 0 0 5px;
+}
+
+.brand-origin p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.ario-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.ario-card {
+  position: relative;
+  padding: 22px 22px 22px 72px;
+  min-height: 140px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.ario-letter {
+  position: absolute;
+  left: 20px;
+  top: 21px;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 850;
+  font-size: 1.05rem;
+}
+
+.ario-card h3 {
+  margin: 0 0 5px;
+  font-size: 1.07rem;
+}
+
+.ario-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.brand-closing {
+  margin: 24px 0 0;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  font-size: 1.03rem;
+}
+
+@media (max-width: 760px) {
+  .brand-origin {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-origin-mark {
+    width: 68px;
+    height: 68px;
+  }
+
+  .ario-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-meaning {
+    padding: 24px;
+  }
+}

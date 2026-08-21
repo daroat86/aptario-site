@@ -84,3 +84,32 @@ Die Startseite enthält einen Abschnitt „Wofür Aptario steht“ mit den Grund
 - Kontrolle
 
 Die frühere Zerlegung des Namens in einzelne Wortbestandteile wird bewusst nicht verwendet.
+
+
+## App-Karten
+
+Der Bereich „Unsere Apps“ verwendet klar getrennte Karten.
+Jede App hat:
+- eigenen Kopfbereich
+- Kategorie
+- App-Name
+- Beschreibung
+- Datenschutz-/Supportlinks
+
+Neue Apps werden einfach als weitere `article.app-card` innerhalb von `.apps-grid`
+eingefügt. Das Raster ordnet sie automatisch in einer sauberen Struktur.
+
+
+## Markenbedeutung
+
+Der Bereich „Wofür Aptario steht“ wird als eigener visueller Markenblock dargestellt:
+
+- APT = appropriate / practical / fit for purpose
+- A = Autonomy
+- R = Respect
+- I = Integrity
+- O = Ownership
+
+Die Darstellung besteht aus einem hervorgehobenen APT-Ursprungsblock und vier
+separaten Werte-Karten. Der Abschnitt ist responsiv und ordnet sich auf Mobilgeräten
+automatisch untereinander an.
