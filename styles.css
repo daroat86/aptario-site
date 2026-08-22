@@ -233,7 +233,7 @@ code {
   position: relative;
   overflow: hidden;
   padding: 0;
-  min-height: 300px;
+  min-height: 275px;
   box-shadow: 0 8px 24px rgba(23, 32, 51, 0.045);
   transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
@@ -254,7 +254,7 @@ code {
   padding: 22px 24px 24px;
   display: flex;
   flex-direction: column;
-  min-height: 205px;
+  min-height: 180px;
 }
 
 .app-card h3 {
